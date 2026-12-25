@@ -5,7 +5,7 @@ import { HiX, HiPaperAirplane, HiChatAlt2 } from 'react-icons/hi'
 import { FaRobot, FaWhatsapp } from 'react-icons/fa'
 import { services } from '../data/services'
 
-const WHATSAPP = 'https://wa.me/447448091908'
+const WHATSAPP = 'https://wa.me/923003209005'
 
 // Rule-based assistant: matches keywords to canned answers with links. No AI service or API key involved.
 const serviceKeywords = [
@@ -75,7 +75,7 @@ function reply(raw) {
   }
   if (/contact|email|phone|number|address|office|location|where/.test(text)) {
     return {
-      text: '📧 info@selectionstechnologies.com\n🇬🇧 UK: +44 7448 091908, Croydon High Street\n🇵🇰 Pakistan: +92 300 3209005, 28 Davis Road, Lahore',
+      text: '📧 info@selectionstechnologies.com\n📞 Phone / WhatsApp: +92 300 3209005\n🇬🇧 UK: Croydon High Street\n🇵🇰 Pakistan: 28 Davis Road, Lahore',
       actions: [actions.contact, actions.whatsapp],
     }
   }

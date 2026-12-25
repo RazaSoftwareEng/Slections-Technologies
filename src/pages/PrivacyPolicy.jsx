@@ -5,7 +5,7 @@ const sections = [
     title: 'Who We Are',
     body: [
       'Selections Technologies ("we", "us", "our") is based on Croydon High Street, United Kingdom. We are the data controller for personal data collected through this website and when we provide our services.',
-      'If you have any questions about this policy or your data, email info@selectionstechnologies.com or call +44 7448 091908.',
+      'If you have any questions about this policy or your data, email info@selectionstechnologies.com or call +92 300 3209005.',
     ],
   },
   {

@@ -24,9 +24,6 @@ const offices = [
     key: 'uk',
     country: 'United Kingdom',
     city: 'London',
-    phoneLabel: 'Phone / WhatsApp',
-    phone: '+44 7448 091908',
-    tel: '+447448091908',
     address: 'Selections Technologies, Croydon High Street, UK',
     map: 'Croydon+High+Street,+Croydon,+UK',
   },
@@ -34,7 +31,7 @@ const offices = [
     key: 'pk',
     country: 'Pakistan',
     city: 'Lahore',
-    phoneLabel: 'Phone',
+    phoneLabel: 'Phone / WhatsApp',
     phone: '+92 300 3209005',
     tel: '+923003209005',
     address: 'Selections Technologies, 28 Davis Road, Lahore, PK',
@@ -191,6 +188,7 @@ export default function Contact() {
                     <span className="rounded-full bg-brand-blue/10 px-3 py-1 text-xs font-semibold text-brand-blue">{city}</span>
                   </div>
                   <div className="space-y-3.5">
+                    {phone && (
                     <div className="flex items-start gap-3">
                       <div className="shrink-0 p-2.5 rounded-xl bg-brand-cyan/10">
                         <MdPhone className="text-cyan-700" size={18} />
@@ -202,6 +200,7 @@ export default function Contact() {
                         </a>
                       </div>
                     </div>
+                    )}
                     <div className="flex items-start gap-3">
                       <div className="shrink-0 p-2.5 rounded-xl bg-purple-400/10">
                         <MdLocationOn className="text-purple-400" size={18} />

@@ -587,7 +587,7 @@ export default function Courses() {
                 Enroll Now <HiArrowRight />
               </Link>
               <a
-                href="https://wa.me/447448091908"
+                href="https://wa.me/923003209005"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-white/60 text-white font-semibold rounded-xl hover:bg-white/10 transition-all hover:-translate-y-0.5"

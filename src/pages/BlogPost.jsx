@@ -271,7 +271,7 @@ export default function BlogPost() {
                     <HiOutlineCalendar size={16} /> Book a Free Demo
                   </Link>
                   <a
-                    href="https://wa.me/447448091908"
+                    href="https://wa.me/923003209005"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="relative flex items-center justify-center gap-2 py-3 bg-[#25D366] hover:bg-green-500 text-white text-sm font-bold rounded-xl transition-colors"

@@ -28,7 +28,7 @@ const socials = [
   { icon: FaFacebookF, href: 'https://www.facebook.com/selections.technologies', label: 'Facebook' },
   { icon: FaInstagram, href: 'https://www.instagram.com/selections.technologies/?hl=en', label: 'Instagram' },
   { icon: FaLinkedinIn, href: 'https://www.linkedin.com/in/selections-technologies/', label: 'LinkedIn' },
-  { icon: FaWhatsapp, href: 'https://wa.me/447448091908', label: 'WhatsApp' },
+  { icon: FaWhatsapp, href: 'https://wa.me/923003209005', label: 'WhatsApp' },
 ]
 
 const companyLinks = [
@@ -375,9 +375,9 @@ export default function Navbar() {
                   <HiOutlineMail size={17} />
                   info@selectionstechnologies.com
                 </a>
-                <a href="tel:+447448091908" className="flex items-center gap-2 text-sm font-medium text-white/90 hover:text-white transition-colors">
+                <a href="tel:+923003209005" className="flex items-center gap-2 text-sm font-medium text-white/90 hover:text-white transition-colors">
                   <HiOutlinePhone size={17} />
-                  +44 7448 091908
+                  +92 300 3209005
                 </a>
               </div>
               <div className="flex items-center gap-4">

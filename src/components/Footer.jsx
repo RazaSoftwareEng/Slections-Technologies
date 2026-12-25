@@ -47,7 +47,7 @@ const contacts = [
   {
     title: 'United Kingdom',
     icon: MdLocationOn,
-    lines: [{ text: '+44 7448 091908', href: 'tel:+447448091908' }, { text: 'Croydon High Street, UK' }],
+    lines: [{ text: 'Croydon High Street, UK' }],
   },
   {
     title: 'Pakistan',
@@ -60,7 +60,7 @@ const socials = [
   { icon: FaFacebookF, href: 'https://www.facebook.com/selections.technologies', label: 'Facebook' },
   { icon: FaInstagram, href: 'https://www.instagram.com/selections.technologies/?hl=en', label: 'Instagram' },
   { icon: FaLinkedinIn, href: 'https://www.linkedin.com/in/selections-technologies/', label: 'LinkedIn' },
-  { icon: FaWhatsapp, href: 'https://wa.me/447448091908', label: 'WhatsApp' },
+  { icon: FaWhatsapp, href: 'https://wa.me/923003209005', label: 'WhatsApp' },
 ]
 
 function LinkColumn({ title, links, viewAll }) {
@@ -173,6 +173,28 @@ export default function Footer() {
           <p>&copy; {new Date().getFullYear()} Selections Technologies. All rights reserved.</p>
           <span className="hidden md:inline text-slate-600">·</span>
           <p>Croydon, UK &nbsp;·&nbsp; Lahore, PK</p>
+        </div>
+
+        {/* Powered by credit */}
+        <div className="mt-6 flex justify-center">
+          <a
+            href="https://www.nextvision-technologies.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[0.04] px-6 py-2.5 text-sm transition-colors hover:border-white/20 hover:bg-white/[0.08]"
+          >
+            <span className="text-slate-400">Powered by</span>
+            <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
+              <defs>
+                <linearGradient id="nv-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stopColor="#ec4899" />
+                  <stop offset="100%" stopColor="#7c3aed" />
+                </linearGradient>
+              </defs>
+              <path d="M3 22V2h5l8 12.5V2h5v20h-5L8 9.5V22z" fill="url(#nv-grad)" />
+            </svg>
+            <span className="font-bold text-white group-hover:text-brand-cyan transition-colors">Next Vision Technologies</span>
+          </a>
         </div>
       </div>
     </footer>

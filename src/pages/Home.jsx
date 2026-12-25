@@ -37,6 +37,7 @@ import {
 } from 'react-icons/hi2'
 import '@fontsource/caveat/latin-700.css'
 import SEO from '../components/SEO'
+import HolidayPopup from '../components/HolidayPopup'
 import { WEB3FORMS_KEY } from '../data/forms'
 import CountUp from '../components/CountUp'
 import PricingPlans from '../components/PricingPlans'
@@ -106,7 +107,7 @@ const faqLd = {
       name: 'Where is Selections Technologies located?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'We are based at Croydon High Street, UK. You can also reach us on WhatsApp at +44 7448 091908 or email info@selectionstechnologies.com.',
+        text: 'We are based at Croydon High Street, UK. You can also reach us on WhatsApp at +92 300 3209005 or email info@selectionstechnologies.com.',
       },
     },
     {
@@ -508,6 +509,7 @@ export default function Home() {
 
   return (
     <>
+      <HolidayPopup />
       <SEO
         title="Web Development & IT Solutions UK"
         description="Selections Technologies is a trusted UK IT company for web development, WordPress, Shopify, mobile apps, digital marketing, graphic design, SEO & custom software. Affordable. Professional. Trusted."
@@ -757,7 +759,7 @@ export default function Home() {
 
               <m.div variants={fadeUp} className="flex flex-col sm:flex-row gap-3">
                 <a
-                  href="https://wa.me/447448091908"
+                  href="https://wa.me/923003209005"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-green-500 hover:bg-green-400 text-white text-sm font-semibold rounded-xl transition-all hover:-translate-y-0.5 shadow-lg shadow-green-500/30"
@@ -766,11 +768,11 @@ export default function Home() {
                   Chat on WhatsApp
                 </a>
                 <a
-                  href="tel:+447448091908"
+                  href="tel:+923003209005"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3 border border-white/20 hover:border-brand-cyan/60 hover:bg-white/5 text-white text-sm font-semibold rounded-xl transition-all hover:-translate-y-0.5"
                 >
                   <HiOutlinePhone size={18} />
-                  Call +44 7448 091908
+                  Call +92 300 3209005
                 </a>
               </m.div>
             </m.div>

@@ -5,6 +5,7 @@ import { Helmet } from 'react-helmet-async'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import FloatingButtons from './components/FloatingButtons'
+import WhatsAppNotice from './components/WhatsAppNotice'
 import ScrollToTop from './components/ScrollToTop'
 import SmoothScroll from './components/SmoothScroll'
 import ScrollProgress from './components/ScrollProgress'
@@ -48,7 +49,7 @@ const structuredData = {
       image: `${BASE}/og-image.png`,
       description:
         'Selections Technologies is a UK-based IT company offering web development, WordPress, Shopify, mobile app development, digital marketing, SEO, graphic design, AI chatbots, CRM, and custom software solutions.',
-      telephone: '+447448091908',
+      telephone: '+923003209005',
       email: 'info@selectionstechnologies.com',
       address: {
         '@type': 'PostalAddress',
@@ -95,7 +96,7 @@ const structuredData = {
       },
       contactPoint: {
         '@type': 'ContactPoint',
-        telephone: '+447448091908',
+        telephone: '+923003209005',
         contactType: 'customer service',
         availableLanguage: ['English'],
         areaServed: 'Worldwide',
@@ -105,7 +106,7 @@ const structuredData = {
         'https://www.facebook.com/selections.technologies',
         'https://www.instagram.com/selections.technologies/?hl=en',
         'https://www.linkedin.com/in/selections-technologies/',
-        `https://wa.me/447448091908`,
+        `https://wa.me/923003209005`,
       ],
       founder: {
         '@type': 'Person',
@@ -180,6 +181,7 @@ export default function App() {
         <Footer />
       </div>
       <FloatingButtons />
+      <WhatsAppNotice />
     </LazyMotion>
   )
 }

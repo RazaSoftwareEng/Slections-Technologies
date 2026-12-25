@@ -409,7 +409,7 @@ export default function PricingPlans({ showHeader = true }) {
                 Get a Free Quote <HiArrowRight />
               </Link>
               <a
-                href="https://wa.me/447448091908"
+                href="https://wa.me/923003209005"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-slate-200 hover:border-green-500 hover:text-green-600 text-navy font-semibold rounded-xl transition-all"

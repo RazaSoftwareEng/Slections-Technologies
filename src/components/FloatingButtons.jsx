@@ -7,7 +7,7 @@ export default function FloatingButtons() {
     <>
       {/* WhatsApp - bottom left */}
       <m.a
-        href="https://wa.me/447448091908"
+        href="https://wa.me/923003209005"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
