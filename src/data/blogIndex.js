@@ -4,6 +4,214 @@
 // so when you add a blog, add a matching entry here too.
 export const blogIndex = [
   {
+    "slug": "best-ai-automation-course-for-beginners",
+    "title": "Best AI Automation Course for Beginners in 2027: What to Learn and How to Choose",
+    "shortTitle": "Best AI Automation Course for Beginners",
+    "category": "AI & Automation",
+    "date": "2026-12-24",
+    "readTime": "5 min read",
+    "excerpt": "There are hundreds of AI automation courses, and most beginners pick the wrong one. Here is what a useful course should teach, the warning signs to avoid and a realistic 12-week path to your first working automation.",
+    "coverGradient": "linear-gradient(135deg, #4f46e5 0%, #22d3ee 100%)",
+    "services": [
+      "ai-automation",
+      "digital-marketing"
+    ]
+  },
+  {
+    "slug": "how-to-automate-business-processes-with-ai",
+    "title": "How to Automate Business Processes with AI: A Step-by-Step Guide for 2027",
+    "shortTitle": "Automate Business Processes with AI",
+    "category": "AI & Automation",
+    "date": "2026-12-22",
+    "readTime": "6 min read",
+    "excerpt": "Most automation projects fail because the wrong process is automated first. This step-by-step guide shows how to pick, map, automate and measure business processes with AI, with examples and a simple scoring method.",
+    "coverGradient": "linear-gradient(135deg, #2563eb 0%, #7c3aed 100%)",
+    "services": [
+      "ai-automation",
+      "custom-software-development",
+      "crm-development"
+    ]
+  },
+  {
+    "slug": "ai-chatbot-development-uk-cost-process",
+    "title": "AI Chatbot Development UK: Costs, Process and How to Choose the Right Company",
+    "shortTitle": "AI Chatbot Development UK",
+    "category": "AI & Automation",
+    "date": "2026-12-19",
+    "readTime": "4 min read",
+    "excerpt": "A clear guide to AI chatbot development in the UK: what a custom chatbot can do, how the build process works, what drives the cost, UK GDPR considerations and the questions to ask any chatbot agency.",
+    "coverGradient": "linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%)",
+    "services": [
+      "ai-chatbot-development",
+      "ai-automation",
+      "web-development"
+    ]
+  },
+  {
+    "slug": "problem-identification-in-business",
+    "title": "Problem Identification in Business: Definition, Process, Examples and Chart",
+    "shortTitle": "Problem Identification in Business",
+    "category": "Business Tips",
+    "date": "2026-12-16",
+    "readTime": "5 min read",
+    "excerpt": "Most failed projects solve the wrong problem. Learn what problem identification means, a clear six-step process, a chart you can reuse and real examples from websites, marketing and software projects.",
+    "coverGradient": "linear-gradient(135deg, #f97316 0%, #ec4899 100%)",
+    "services": [
+      "it-consulting",
+      "custom-software-development",
+      "digital-marketing"
+    ]
+  },
+  {
+    "slug": "online-marketing-best-practices",
+    "title": "Online Marketing Best Practices: 12 Rules for Online Business Marketing in 2027",
+    "shortTitle": "Online Marketing Best Practices",
+    "category": "Digital Marketing",
+    "date": "2026-12-13",
+    "readTime": "4 min read",
+    "excerpt": "Platforms change every year, but the businesses that grow online follow the same core rules. Here are 12 online marketing best practices for 2027, with practical actions you can apply this month.",
+    "coverGradient": "linear-gradient(135deg, #a855f7 0%, #f43f5e 100%)",
+    "services": [
+      "digital-marketing",
+      "seo",
+      "meta-google-ads"
+    ]
+  },
+  {
+    "slug": "whatsapp-automation-uk-businesses",
+    "title": "WhatsApp Automation for UK Businesses: The Complete Guide",
+    "shortTitle": "WhatsApp Automation for UK Businesses",
+    "category": "AI & Automation",
+    "date": "2026-12-10",
+    "readTime": "4 min read",
+    "excerpt": "WhatsApp is where many UK customers prefer to talk. This guide explains how to automate WhatsApp for enquiries, bookings and reminders, the difference between the Business app and API, costs and UK GDPR points.",
+    "coverGradient": "linear-gradient(135deg, #16a34a 0%, #0ea5e9 100%)",
+    "services": [
+      "ai-automation",
+      "ai-chatbot-development",
+      "crm-development"
+    ]
+  },
+  {
+    "slug": "chatbot-development-company-london-barking",
+    "title": "Chatbot Development Company in London and Barking: A Guide for Local Businesses",
+    "shortTitle": "Chatbot Development in London & Barking",
+    "category": "AI & Automation",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "Choosing a chatbot development company in London or Barking? This guide covers local use cases, what a good agency delivers, costs, timelines and how to get an AI chatbot working for your business.",
+    "coverGradient": "linear-gradient(135deg, #1d4ed8 0%, #14b8a6 100%)",
+    "services": [
+      "ai-chatbot-development",
+      "ai-automation",
+      "web-development"
+    ]
+  },
+  {
+    "slug": "online-marketing-in-pakistan-best-practices-startups",
+    "title": "Online Marketing in Pakistan: Best Practices for Startups and Small Businesses",
+    "shortTitle": "Online Marketing in Pakistan",
+    "category": "Digital Marketing",
+    "date": "2026-12-04",
+    "readTime": "4 min read",
+    "excerpt": "Marketing online in Pakistan has its own rules: WhatsApp is the sales desk, trust decides the order and mobile data shapes every page. Here are the best practices that work for Pakistani startups, plus a 90-day plan.",
+    "coverGradient": "linear-gradient(135deg, #059669 0%, #a855f7 100%)",
+    "services": [
+      "digital-marketing",
+      "meta-google-ads",
+      "seo"
+    ]
+  },
+  {
+    "slug": "ai-lead-generation-pakistan",
+    "title": "AI Lead Generation in Pakistan: Tools, Process and Realistic Results",
+    "shortTitle": "AI Lead Generation in Pakistan",
+    "category": "AI & Automation",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "AI will not magically find customers, but it can make sure none slip away. Here is how Pakistani businesses use AI to capture, qualify and follow up leads, with a step-by-step process and realistic results.",
+    "coverGradient": "linear-gradient(135deg, #0d9488 0%, #2563eb 100%)",
+    "services": [
+      "ai-lead-generation",
+      "ai-automation",
+      "crm-development"
+    ]
+  },
+  {
+    "slug": "ai-automation-agency-pakistan",
+    "title": "AI Automation Agency in Pakistan: Services, Costs and How to Choose the Right One",
+    "shortTitle": "AI Automation Agency in Pakistan",
+    "category": "AI & Automation",
+    "date": "2026-11-28",
+    "readTime": "3 min read",
+    "excerpt": "AI agencies are appearing everywhere in Pakistan. This guide explains what AI automation services actually include, what affects the cost and how to choose an agency that delivers working systems, not just demos.",
+    "coverGradient": "linear-gradient(135deg, #4338ca 0%, #059669 100%)",
+    "services": [
+      "ai-automation",
+      "it-consulting",
+      "custom-software-development"
+    ]
+  },
+  {
+    "slug": "how-to-use-gemini-agent-for-business",
+    "title": "How to Use Gemini Agent for Business: What It Does and When to Use It",
+    "shortTitle": "How to Use Gemini Agent",
+    "category": "AI & Automation",
+    "date": "2026-11-25",
+    "readTime": "4 min read",
+    "excerpt": "Google’s Gemini Agent can carry out multi-step tasks for you. Here is what it is good at, how to access it, practical business uses, the limits to know and when a custom AI agent is the better choice.",
+    "coverGradient": "linear-gradient(135deg, #1a73e8 0%, #a142f4 100%)",
+    "services": [
+      "ai-automation",
+      "ai-chatbot-development"
+    ]
+  },
+  {
+    "slug": "what-is-rag-data-sources-rag-systems",
+    "title": "What Is RAG? The Data Sources Integrated With RAG Systems, Explained",
+    "shortTitle": "What Is RAG? Data Sources Explained",
+    "category": "AI & Automation",
+    "date": "2026-11-22",
+    "readTime": "3 min read",
+    "excerpt": "RAG is how AI assistants answer from your own documents instead of guessing. This guide explains how it works, which data sources RAG systems typically use, how to prepare them and where businesses use it.",
+    "coverGradient": "linear-gradient(135deg, #0f766e 0%, #6366f1 100%)",
+    "services": [
+      "ai-chatbot-development",
+      "ai-automation",
+      "custom-software-development"
+    ]
+  },
+  {
+    "slug": "ecommerce-website-price-in-pakistan",
+    "title": "E-commerce Website Price in Pakistan (2027): Full Cost Breakdown Including Hosting",
+    "shortTitle": "E-commerce Website Price in Pakistan",
+    "category": "E-Commerce",
+    "date": "2026-11-19",
+    "readTime": "3 min read",
+    "excerpt": "Planning an online store in Pakistan? Here is a clear breakdown of e-commerce website prices for Shopify, WooCommerce and custom builds, plus hosting, payment gateway and yearly running costs.",
+    "coverGradient": "linear-gradient(135deg, #16a34a 0%, #f59e0b 100%)",
+    "services": [
+      "ecommerce-solutions",
+      "shopify-development",
+      "wordpress-development"
+    ]
+  },
+  {
+    "slug": "custom-wordpress-development-uk",
+    "title": "Custom WordPress Development UK: Themes, WooCommerce and Automation Explained",
+    "shortTitle": "Custom WordPress Development UK",
+    "category": "Web Development",
+    "date": "2026-11-17",
+    "readTime": "3 min read",
+    "excerpt": "Off-the-shelf themes get you started, but growing UK businesses often need more. Here is what custom WordPress development involves, from bespoke themes and WooCommerce to automation, speed and security.",
+    "coverGradient": "linear-gradient(135deg, #21759b 0%, #6366f1 100%)",
+    "services": [
+      "wordpress-development",
+      "web-development",
+      "ecommerce-solutions"
+    ]
+  },
+  {
     slug: "ai-agents-for-small-business-uk-2026",
     title: "AI Agents for Small Businesses in 2026: What They Can Actually Automate (UK Guide)",
     shortTitle: "AI Agents for Small Businesses",

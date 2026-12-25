@@ -1,6 +1,10 @@
 import { latestBlogs } from './blogs-2026.js'
+import { decemberBlogsA } from './blogs-2026-12-a.js'
+import { decemberBlogsB } from './blogs-2026-12-b.js'
 
 export const blogs = [
+  ...decemberBlogsA,
+  ...decemberBlogsB,
   ...latestBlogs,
   {
     id: 1,
